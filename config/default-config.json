@@ -1,0 +1,5 @@
+{
+  "session": { "warnMinutes": 60, "blockMinutes": 120 },
+  "concurrent": { "warn": 3, "block": 5 },
+  "dailyTokens": { "warn": 2000000, "block": 5000000 }
+}

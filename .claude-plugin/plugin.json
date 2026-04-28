@@ -1,0 +1,7 @@
+{
+  "name": "stopclaud",
+  "version": "0.1.0",
+  "description": "Claude Code usage governor — warns and hard-blocks tool calls when per-session time, concurrent terminals, or daily token limits are exceeded.",
+  "author": { "name": "Imran Mohammed" },
+  "skills": ["./skills/stopclaud"]
+}

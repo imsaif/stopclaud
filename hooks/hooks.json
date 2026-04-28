@@ -1,0 +1,11 @@
+{
+  "SessionStart": [
+    { "hooks": [{ "type": "command", "command": "node ~/.claude/stopclaud-plugin/bin/stopclaud.mjs sessionstart" }] }
+  ],
+  "PreToolUse": [
+    { "hooks": [{ "type": "command", "command": "node ~/.claude/stopclaud-plugin/bin/stopclaud.mjs pretool" }] }
+  ],
+  "PostToolUse": [
+    { "hooks": [{ "type": "command", "command": "node ~/.claude/stopclaud-plugin/bin/stopclaud.mjs posttool" }] }
+  ]
+}
